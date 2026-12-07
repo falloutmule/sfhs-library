@@ -1,5 +1,5 @@
 // Updates touch only this launcher's shell cache. Apps and saves stay in IndexedDB.
-const HASH = '572241b7e6cee48d92c9cb24ced61b1a8e722062b6bb882a82fcdef703636646';
+const HASH = 'e1ee6f1acadd2a44fb85f5ba20f630a09362cb429766ea5724f687dfb1bb2086';
 const PREFIX = 'sfhs-launcher:' + new URL(self.registration.scope).pathname + ':';
 const CACHE = PREFIX + HASH.slice(0,16);
 const SHELL = new URL('./index.html',self.registration.scope).href;
